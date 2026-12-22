@@ -1,5 +1,5 @@
 //! Wide-event logger: one JSON line per unit of work, `snake_case` fields.
-//! Format rules live in the Projects/personal wide-event-logging standard.
+//! Format rules are in `docs/specs/2026-10-24-isp-snitch-design.md`.
 
 use serde::Serialize;
 use serde_json::{Map, Value};

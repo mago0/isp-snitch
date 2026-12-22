@@ -181,7 +181,7 @@ Defaults: Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9.
 
 ### Logging
 
-Wide-event format (Projects/personal standard): JSON to stdout, `snake_case`
+Wide-event format: JSON to stdout, `snake_case`
 fields, one event per HTTP request (`method`, `path`, `status`, `duration_ms`,
 `outcome`), one event per minute flush (`action=probe_flush`, with per-target
 counts), and one event per rollup or retention run. `/healthz` is not logged.
